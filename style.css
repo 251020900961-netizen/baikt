@@ -1,0 +1,185 @@
+/* Reset CSS cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 10px;
+}
+
+/* 1. NAVBAR */
+.navbar {
+    display: flex;
+    background-color: #4CAF50; /* Màu xanh lá đặc trưng */
+    overflow-x: auto;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    padding: 10px 12px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.navbar a:hover, .navbar a.active {
+    background-color: #388E3C;
+}
+
+/* 2. KHU VỰC TIN NỔI BẬT (3 CỘT) */
+.main-news-section {
+    display: grid;
+    grid-template-columns: 2.2fr 1.2fr 1.2fr;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* Cột trái: Ảnh tin chính */
+.featured-news img {
+    width: 100%;
+    height: 300px; /* Chiều cao cố định cho khung tin chính */
+    object-fit: cover; /* Giúp ảnh tự ôm vừa khung mà KHÔNG BỊ MÉO */
+    border-radius: 4px;
+}
+
+.featured-news h2 {
+    font-size: 18px;
+    margin: 8px 0;
+    color: #111;
+}
+
+.featured-news p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Lưới 4 tin phụ bên dưới cột trái */
+.sub-news-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.sub-news-card img {
+    width: 100%;
+    height: 80px; /* Chiều cao cố định cho 4 ảnh nhỏ */
+    object-fit: cover; /* Giúp 4 ảnh nhỏ ôm vừa khung */
+    border-radius: 3px;
+}
+
+.sub-news-card p {
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 4px;
+    line-height: 1.3;
+}
+
+/* Cột giữa: Danh sách tin tức */
+.center-col {
+    border-left: 1px solid #eee;
+    border-right: 1px solid #eee;
+    padding: 0 10px;
+}
+
+.news-list-item {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #ddd;
+}
+
+.category-tag {
+    display: block;
+    font-size: 10px;
+    color: #777;
+    text-transform: uppercase;
+}
+
+.news-list-item a {
+    text-decoration: none;
+    color: #222;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.news-list-item a:hover {
+    color: #4CAF50;
+}
+
+/* Cột phải: Banner quảng cáo */
+.right-col {
+    position: relative;
+}
+
+.ad-banner img {
+    width: 100%;
+    height: 100%;
+    max-height: 520px; /* Chiều cao tối đa cho banner quảng cáo */
+    object-fit: cover; /* Cắt cúp vừa vặn ô quảng cáo dài */
+    border-radius: 4px;
+}
+
+/* 3. THÔNG TIN DOANH NGHIỆP */
+.business-section {
+    margin-top: 30px;
+    border-top: 2px solid #4CAF50;
+    padding-top: 10px;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.section-title h3 {
+    font-size: 15px;
+    color: #333;
+    border-left: 3px solid #4CAF50;
+    padding-left: 8px;
+}
+
+.slider-controls button {
+    background: none;
+    border: 1px solid #ccc;
+    padding: 2px 8px;
+    cursor: pointer;
+}
+
+.business-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.business-card img {
+    width: 100%;
+    height: 140px; /* Chiều cao cố định cho ảnh doanh nghiệp */
+    object-fit: cover; /* Giúp ảnh ôm vừa khung hình nhật */
+    border-radius: 3px;
+}
+
+.business-card p {
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 6px;
+    line-height: 1.3;
+}
